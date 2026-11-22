@@ -19,6 +19,7 @@ These are the intended GitHub Pages URLs for the existing German Terms of Servic
 | Memory Palace Training | `com.austriao.memory_palace_builder` | https://persie0.github.io/legal/terms/memory-palace-training/ |
 | MoWa | `at.austriao.mowa` | https://persie0.github.io/legal/terms/mowa-language-learning/ |
 | Neon Snake | `at.persie0.neon_snake_matrix` | https://persie0.github.io/legal/terms/neon-snake/ |
+| Network Problem Detector | `at.persie0.networkdoctor` | https://persie0.github.io/legal/terms/network-problem-detector/ |
 | NomadRank | `at.persie0.nomadrank` | https://persie0.github.io/legal/terms/nomadrank/ |
 | Pareader | `at.austriao.pareader` | https://persie0.github.io/legal/terms/pareader-news-languages/ |
 | Photo Print Size Editor | `at.persie0.imageprintsize` | https://persie0.github.io/legal/terms/photo-print-size-editor/ |
