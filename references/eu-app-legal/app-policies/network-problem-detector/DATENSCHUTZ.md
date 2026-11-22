@@ -45,7 +45,7 @@ Nur wenn Sie die Teilen-Funktion auswählen, wird eine Textzusammenfassung an di
 
 ## 7. Speicherdauer, Empfänger und Übermittlungen
 
-Die lokale Liste ist auf die letzten 20 Prüfungen begrenzt und kann durch das Löschen der App-Daten entfernt werden. Fehlerberichte und technisch notwendige Serverprotokolle werden nur so lange aufbewahrt, wie dies für Fehleranalyse, Sicherheit und Betrieb erforderlich ist; eine verbindliche konkrete Löschfrist des Servers ist in den geprüften Quellen nicht dokumentiert und sollte vor Veröffentlichung ergänzt werden. Externe Testdienste können eigene Aufbewahrungsfristen und Verarbeitungsorte haben. Internationale Übermittlungen durch diese unabhängigen Dienste sind möglich; deren Garantien sind ihren Datenschutzhinweisen zu entnehmen.
+Die lokale Liste ist auf die letzten 20 Prüfungen begrenzt und kann durch das Löschen der App-Daten entfernt werden. Fehlerberichte und technisch notwendige Serverprotokolle werden nur so lange aufbewahrt, wie dies für Fehleranalyse, Sicherheit und Betrieb erforderlich ist; die konkrete Dauer richtet sich nach dem Erforderlichkeitsgrundsatz für diese Zwecke. Externe Testdienste können eigene Aufbewahrungsfristen und Verarbeitungsorte haben. Internationale Übermittlungen durch diese unabhängigen Dienste sind möglich; deren Garantien sind ihren Datenschutzhinweisen zu entnehmen.
 
 ## 8. Ihre Rechte und Kontakt
 
