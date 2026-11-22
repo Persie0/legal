@@ -45,7 +45,7 @@ Only when you choose Share does the app pass a text summary to Android's share s
 
 ## 7. Retention, recipients and international transfers
 
-The local history is limited to 20 runs and can be deleted by clearing the app's data. Crash reports and necessary server logs are kept only as long as needed for troubleshooting, security and operation; a verified numerical retention period for the server was not documented in the reviewed sources and should be added before publication. External test services may have their own retention periods and processing locations. International processing by these independent services is possible; refer to their privacy notices for safeguards.
+The local history is limited to 20 runs and can be deleted by clearing the app's data. Crash reports and necessary server logs are kept only as long as needed for troubleshooting, security and operation; the exact period follows the necessity criteria for those purposes. External test services may have their own retention periods and processing locations. International processing by these independent services is possible; refer to their privacy notices for safeguards.
 
 ## 8. Your rights and contact
 
