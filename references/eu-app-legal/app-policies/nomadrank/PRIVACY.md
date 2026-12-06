@@ -9,7 +9,7 @@ permalink: /privacy/nomadrank/en/
 
 # Privacy Policy for NomadRank
 
-**Last updated:** 5 November 2026
+**Last updated:** 6 December 2026
 
 ## 1. Scope
 
@@ -54,10 +54,10 @@ Processing is organised by function. A distinction must be drawn between purely 
 
 **Choosing regional defaults, currency, language or the consent flow**
 
-- Data: public IP address, request metadata and a country/region derived from them; no GPS location.
-- Legal basis: Art. 6(1)(f) GDPR (minimal regional configuration). Regional settings can be overridden where offered.
-- Recipients: whichever country-lookup service is available first (see section 6).
-- Retention: the response is used transiently or cached locally; Persie0 keeps no server log. Providers store request logs according to their policies.
+- Data: country/region code from the device's language settings (locale); no IP-based location detection or GPS access for this purpose.
+- Legal basis: function you requested; where we process personal data ourselves, Art. 6(1)(f) GDPR (minimal regional configuration). The suggested selection can be changed.
+- Recipients: no external country-lookup services in the updated app version. The home country you confirm is processed as part of the account function (see above).
+- Retention: the region code is used locally to suggest defaults. Confirmed settings and account data are stored as described above. For older app versions, see the additional information in section 6.
 
 **Extracting travel suggestions and resolving destinations for an import you start** *(optional)*
 
@@ -109,7 +109,9 @@ Account, travel, group and contact functions run on our backend at Oracle Cloud 
 
 ### Country lookup
 
-For regional defaults, the first available of the services ipapi.co, FreeIPAPI or ip-api.com is queried. [Provider privacy notice](https://ipapi.co/privacy/)
+In the updated app version, regional defaults are based exclusively on the country/region code from the device's language settings (locale). Detection takes place locally without IP-based location detection, GPS access or requests to external services. If no usable country code is available, the home country can be selected manually. The device setting does not necessarily reflect the actual location.
+
+**Note for older app versions:** Until the updated version is installed, previous IP-based country lookups (e.g. ipapi.co, FreeIPAPI) may still occur. These may process the public IP address, request metadata and a country derived from them. The legal basis is Art. 6(1)(f) GDPR (regional configuration). Recipients are the services queried; their retention periods and privacy policies apply. [ipapi.co privacy notice](https://ipapi.co/privacy/).
 
 ### Optional Gemini travel import (with your own API key)
 
@@ -133,7 +135,7 @@ Local records remain until you delete them; uninstalling removes the offline cop
 
 ## 8. Transfers to third countries
 
-The NomadRank backend and the GlitchTip installation are located in Frankfurt am Main (Germany); for this data there is no transfer to a third country. Firebase (Google), Google AI (Gemini), the map provider CARTO and the country-lookup and content services may also process data outside the EEA. Insofar as the GDPR applies, such transfers are based on a permissible ground under Art. 44 et seq. GDPR, such as an applicable adequacy decision or suitable contractual safeguards.
+The NomadRank backend and the GlitchTip installation are located in Frankfurt am Main (Germany); for this data there is no transfer to a third country. Firebase (Google), Google AI (Gemini), the map provider CARTO and the content services and, in older app versions, IP-based country-lookup services may also process data outside the EEA. Insofar as the GDPR applies, such transfers are based on a permissible ground under Art. 44 et seq. GDPR, such as an applicable adequacy decision or suitable contractual safeguards.
 
 ## 9. Your rights
 

@@ -9,7 +9,7 @@ permalink: /privacy/nomadrank/
 
 # Datenschutzerklärung für NomadRank
 
-**Stand:** 5. November 2026
+**Stand:** 6. Dezember 2026
 
 ## 1. Geltungsbereich
 
@@ -54,10 +54,10 @@ Die Verarbeitung ist nach Funktion gegliedert. Dabei ist zwischen rein lokaler V
 
 **Regionale Voreinstellungen, Währung, Sprache oder Einwilligungsablauf wählen**
 
-- Daten: öffentliche IP-Adresse, Anfragemetadaten und ein daraus abgeleitetes Land/eine Region; kein GPS-Standort.
-- Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (minimale regionale Konfiguration). Regionale Einstellungen können, soweit angeboten, überschrieben werden.
-- Empfänger: der jeweils zuerst verfügbare Ländererkennungsdienst (siehe Abschnitt 6).
-- Speicherdauer: die Antwort wird vorübergehend verwendet oder lokal zwischengespeichert; Persie0 führt kein Serverprotokoll. Anbieter speichern Anfrageprotokolle nach ihren Richtlinien.
+- Daten: Länder-/Regionscode aus den Spracheinstellungen des Geräts (Locale); keine IP-basierte Standortbestimmung und kein GPS-Zugriff für diesen Zweck.
+- Rechtsgrundlage: angeforderte Funktion; soweit personenbezogene Daten durch uns verarbeitet werden, Art. 6 Abs. 1 lit. f DSGVO (minimale regionale Konfiguration). Die vorgeschlagene Auswahl kann geändert werden.
+- Empfänger: keine externen Ländererkennungsdienste in der aktualisierten App-Version. Das von Ihnen bestätigte Heimatland wird im Rahmen der Kontofunktion verarbeitet (siehe oben).
+- Speicherdauer: der Regionscode wird lokal zur Voreinstellung verwendet. Bestätigte Einstellungen und Kontodaten werden wie oben beschrieben gespeichert. Für ältere App-Versionen gelten die ergänzenden Hinweise in Abschnitt 6.
 
 **Bei von Ihnen gestartetem Import Reisevorschläge extrahieren und Ziele auflösen** *(optional)*
 
@@ -109,7 +109,9 @@ Konto-, Reise-, Gruppen- und Kontaktfunktionen laufen auf unserem Backend bei Or
 
 ### Ländererkennung
 
-Für regionale Voreinstellungen wird der zuerst verfügbare der Dienste ipapi.co, FreeIPAPI oder ip-api.com abgefragt. [Datenschutzhinweise des Dienstes](https://ipapi.co/privacy/)
+In der aktualisierten App-Version wird für regionale Voreinstellungen ausschließlich der Länder-/Regionscode aus den Spracheinstellungen des Geräts (Locale) verwendet. Die Ermittlung erfolgt lokal und ohne IP-basierte Standortbestimmung, GPS-Zugriff oder Abfrage externer Dienste. Ist kein verwendbarer Ländercode verfügbar, kann das Heimatland manuell ausgewählt werden. Die Geräteeinstellung gibt nicht zwingend den tatsächlichen Aufenthaltsort an.
+
+**Hinweis für ältere App-Versionen:** Bis zur Installation der aktualisierten Version können bisherige IP-basierte Länderabfragen (z. B. ipapi.co, FreeIPAPI) weiterhin stattfinden. Dabei können die öffentliche IP-Adresse, Anfragemetadaten und ein daraus abgeleitetes Land verarbeitet werden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (regionale Konfiguration). Empfänger sind die jeweils abgefragten Dienste; deren Aufbewahrungsfristen und Datenschutzbestimmungen gelten. [Datenschutzhinweise von ipapi.co](https://ipapi.co/privacy/).
 
 ### Optionaler Gemini-Reiseimport (mit eigenem API-Schlüssel)
 
@@ -133,7 +135,7 @@ Lokale Datensätze bleiben bis zu Ihrer Löschung bestehen; die Deinstallation e
 
 ## 8. Übermittlung in Drittländer
 
-Das NomadRank-Backend und die GlitchTip-Installation stehen in Frankfurt am Main (Deutschland); für diese Daten besteht keine Übermittlung in ein Drittland. Firebase (Google), Google AI (Gemini), der Kartenanbieter CARTO sowie die Ländererkennungs- und Inhaltsdienste können Daten auch außerhalb des EWR verarbeiten. Soweit die DSGVO anwendbar ist, beruhen solche Übermittlungen auf einer zulässigen Grundlage nach Art. 44 ff. DSGVO, etwa einem einschlägigen Angemessenheitsbeschluss oder geeigneten Vertragsgarantien.
+Das NomadRank-Backend und die GlitchTip-Installation stehen in Frankfurt am Main (Deutschland); für diese Daten besteht keine Übermittlung in ein Drittland. Firebase (Google), Google AI (Gemini), der Kartenanbieter CARTO sowie die Inhaltsdienste sowie bei älteren App-Versionen die IP-basierten Ländererkennungsdienste können Daten auch außerhalb des EWR verarbeiten. Soweit die DSGVO anwendbar ist, beruhen solche Übermittlungen auf einer zulässigen Grundlage nach Art. 44 ff. DSGVO, etwa einem einschlägigen Angemessenheitsbeschluss oder geeigneten Vertragsgarantien.
 
 ## 9. Ihre Rechte
 
