@@ -1,6 +1,6 @@
 # App-specific privacy policies and terms — editable drafts
 
-**Portfolio date: 16 October 2026 · 32 applications · original German drafting text.**
+**Portfolio date: 16 October 2026 · 32 released applications + 1 pre-release app · original German drafting text.**
 
 These files contain the individual **Datenschutzerklärungn** and **Nutzungsbedingungen**, without technical editorial instructions inside the app-facing text. The separate [internal verification log](../INTERNAL_OPEN_QUESTIONS.md) identifies facts that still need confirmation. They have not replaced the live privacy pages.
 
@@ -40,6 +40,7 @@ These files contain the individual **Datenschutzerklärungn** and **Nutzungsbedi
 | **Screenshot Detector** | [Privacy draft](screenshot-detector/DATENSCHUTZ.md) | [Terms draft](screenshot-detector/NUTZUNGSBEDINGUNGEN.md) | [Code audit](../app-checklists/screenshot-detector.md) | [Google Play](https://play.google.com/store/apps/details?id=at.persie0.screenchecker) |
 | **Secret Audio Messages** | [Privacy draft](secret-audio-messages/DATENSCHUTZ.md) | [Terms draft](secret-audio-messages/NUTZUNGSBEDINGUNGEN.md) | [Code audit](../app-checklists/secret-audio-messages.md) | [Google Play](https://play.google.com/store/apps/details?id=at.austriao.secret_audio_message) |
 | **Selfie Diary** | [Privacy draft](selfie-diary/DATENSCHUTZ.md) | [Terms draft](selfie-diary/NUTZUNGSBEDINGUNGEN.md) | [Code audit](../app-checklists/selfie-diary.md) | [Google Play](https://play.google.com/store/apps/details?id=com.persie0.selfie_diary) |
+| **Skip Silence Video Player** (pre-release) | [Privacy draft](skip-silence-video-player/DATENSCHUTZ.md) | [Terms draft](skip-silence-video-player/NUTZUNGSBEDINGUNGEN.md) | [Code audit](../app-checklists/skip-silence-video-player.md) | Android / iOS; store release not verified |
 | **Toilet Compass** | [Privacy draft](toilet-compass-wc-finder/DATENSCHUTZ.md) | [Terms draft](toilet-compass-wc-finder/NUTZUNGSBEDINGUNGEN.md) | [Code audit](../app-checklists/toilet-compass-wc-finder.md) | [Google Play](https://play.google.com/store/apps/details?id=at.persie0.toiletcompass) |
 | **UniMinder** | [Privacy draft](uniminder-uni-companion/DATENSCHUTZ.md) | [Terms draft](uniminder-uni-companion/NUTZUNGSBEDINGUNGEN.md) | [Code audit](../app-checklists/uniminder-uni-companion.md) | [Google Play](https://play.google.com/store/apps/details?id=at.persie0.uniminder) |
 | **Vitamin D Tracker** | [Privacy draft](vitamin-d-tracker/DATENSCHUTZ.md) | [Terms draft](vitamin-d-tracker/NUTZUNGSBEDINGUNGEN.md) | [Code audit](../app-checklists/vitamin-d-tracker.md) | [Google Play](https://play.google.com/store/apps/details?id=at.persie0.vitamindtracker) |
