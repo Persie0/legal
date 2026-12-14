@@ -33,6 +33,7 @@ These are the intended GitHub Pages URLs for the existing German Terms of Servic
 | Screenshot Detector | `at.persie0.screenchecker` | https://persie0.github.io/legal/terms/screenshot-detector/ |
 | Secret Audio Messages | `at.austriao.secret_audio_message` | https://persie0.github.io/legal/terms/secret-audio-messages/ |
 | Selfie Diary | `com.persie0.selfie_diary` | https://persie0.github.io/legal/terms/selfie-diary/ |
+| Skip Silence Video Player | `at.persie0.skipsilenceplayer` | https://persie0.github.io/legal/terms/skip-silence-video-player/ |
 | Toilet Compass | `at.persie0.toiletcompass` | https://persie0.github.io/legal/terms/toilet-compass-wc-finder/ |
 | UniMinder | `at.persie0.uniminder` | https://persie0.github.io/legal/terms/uniminder-uni-companion/ |
 | Vitamin D Tracker | `at.persie0.vitamindtracker` | https://persie0.github.io/legal/terms/vitamin-d-tracker/ |
