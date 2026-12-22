@@ -34,6 +34,7 @@ These are the intended GitHub Pages URLs for the existing German Terms of Servic
 | Secret Audio Messages | `at.austriao.secret_audio_message` | https://persie0.github.io/legal/terms/secret-audio-messages/ |
 | Selfie Diary | `com.persie0.selfie_diary` | https://persie0.github.io/legal/terms/selfie-diary/ |
 | Skip Silence Video Player | `at.persie0.skipsilenceplayer` | https://persie0.github.io/legal/terms/skip-silence-video-player/ |
+| StemLab | `at.persie0.stem` | https://persie0.github.io/legal/terms/stemlab/ |
 | Toilet Compass | `at.persie0.toiletcompass` | https://persie0.github.io/legal/terms/toilet-compass-wc-finder/ |
 | UniMinder | `at.persie0.uniminder` | https://persie0.github.io/legal/terms/uniminder-uni-companion/ |
 | Vitamin D Tracker | `at.persie0.vitamindtracker` | https://persie0.github.io/legal/terms/vitamin-d-tracker/ |
@@ -41,4 +42,4 @@ These are the intended GitHub Pages URLs for the existing German Terms of Servic
 | Yoyillo | `at.persie0.hanziHero` | https://persie0.github.io/legal/terms/yoyillo-learn-chinese-offline/ |
 | Video Upscaler Offline (macOS) | `null` | https://persie0.github.io/legal/terms/video-upscaler-offline-macos/ |
 
-**Source of truth:** `references/eu-app-legal/app-policies/<app-slug>/NUTZUNGSBEDINGUNGEN.md`. Do not edit generated site output; Jekyll uses the existing Markdown document. No app-specific terms were newly invented for this deployment.
+**Source of truth:** `references/eu-app-legal/app-policies/<app-slug>/NUTZUNGSBEDINGUNGEN.md`. Do not edit generated site output; Jekyll uses the existing Markdown document. StemLab terms are a new draft and require review before use.
