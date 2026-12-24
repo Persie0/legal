@@ -1,10 +1,19 @@
+---
+layout: legal
+legal_kind: privacy-en
+app_name: "Resistor Finder"
+package_id: "at.austriao.resistor_calc"
+title: "Privacy Policy – Resistor Finder (English)"
+permalink: /privacy/resistor-finder/en/
+---
+
 # Privacy Policy – Resistor Finder
 
-**Last updated:** 5 November 2026
+**Last updated:** 24 December 2026
 
 ## 1. Who does this policy apply to?
 
-This policy applies to **Resistor Finder**, an application for calculating resistance values from colour-code inputs. In the reviewed version, paid features are purchased via the app store's native purchase libraries, not via RevenueCat. For external websites or voluntarily connected online accounts, the operators' own privacy notices may additionally apply.
+This policy applies to **Resistor Finder**, an application for calculating resistance values from colour-code inputs. In the reviewed version, paid features are purchased via the app store's native purchase libraries, not via RevenueCat. For external websites and the app stores, the operators' own privacy notices may additionally apply.
 
 ## 2. Who is the controller?
 
@@ -12,9 +21,9 @@ This policy applies to **Resistor Finder**, an application for calculating resis
 
 ## 3. At a glance
 
-- The colour-ring calculation runs on your device; inputs and results remain stored locally.
+- The colour-ring calculation runs on your device; inputs and results are processed locally.
 - No user account is required.
-- The Android version displays advertising via Appodeal; personalised advertising only takes place after your consent.
+- The free version displays advertising via Appodeal. Personalised advertising requires consent; on iOS, the app is configured for contextual (non-personalised) ads only.
 - Voluntary unlockings are billed via the app store; payment instruments are processed by the store.
 - Error reports go to a self-operated GlitchTip installation in Frankfurt am Main.
 
@@ -24,7 +33,7 @@ We distinguish between information processed exclusively in the private storage 
 
 **Local app function**
 
-- Data: selected colour rings and calculation values; settings and recent calculations.
+- Data: selected colour rings and calculation values; local settings, usage counters and purchase-unlock state.
 - Legal basis: function you requested; where we process personal data ourselves, Art. 6(1)(b) GDPR.
 - Recipients: none; the processing takes place on your device.
 - Retention/deletion: until you delete it, reset the app data or uninstall.
@@ -32,7 +41,7 @@ We distinguish between information processed exclusively in the private storage 
 **Display and measure advertising and prevent ad fraud** *(optional; personalised advertising only with consent)*
 
 - Data: advertising ID (where permitted), IP address, device and app information, ad impressions, clicks and fraud-prevention signals, and an approximate location derived from the IP address.
-- Legal basis: consent under Art. 6(1)(a) GDPR and § 165(3) TKG 2021 (Austrian Telecommunications Act) for non-essential access to end devices. You can change this choice in the app's privacy settings.
+- Legal basis: consent under Art. 6(1)(a) GDPR and § 165(3) TKG 2021 (Austrian Telecommunications Act) for non-essential access to end devices. You can reopen the advertising consent form using the Privacy Consent option in the app's settings.
 - Recipients: Appodeal and its advertising partners (see section 6).
 - Retention: the consent choice remains on the device until it is changed, reset or the app is removed; for Appodeal and its partners, the periods stated in their privacy notices apply.
 
@@ -59,7 +68,7 @@ We distinguish between information processed exclusively in the private storage 
 
 ## 5. Data on the device and permissions
 
-For the processes you start, in particular the selected colour rings and calculation values as well as settings and recent calculations are processed. This information serves the app function and is not automatically available to all external companies. Data in the app can – depending on the deletion function offered – be removed individually, deleted by resetting the app data or removed by uninstalling. A file you exported yourself remains in the chosen destination directory.
+For the processes you start, in particular the selected colour rings and calculation values as well as local settings, usage counters and purchase-unlock state are processed. This information serves the app function and is not automatically available to all external companies. Data in the app can – depending on the deletion function offered – be removed individually, deleted by resetting the app data or removed by uninstalling. A file you exported yourself remains in the chosen destination directory.
 
 - Network: connection for advertising, diagnostics and purchases.
 - Email app, only if you choose to send a report: send a support message.
@@ -70,7 +79,7 @@ A system permission serves solely the designated device access. It does not repl
 
 ### Advertising (Appodeal)
 
-For the delivery of advertisements, the Android version integrates Appodeal and the following mediation and provider networks: [Appodeal](https://appodeal.com/privacy-policy/), [AppLovin](https://legal.applovin.com/privacy/), [BidMachine](https://www.bidmachine.com/privacy-policy), **Bidon** (ad mediation), [BIGO Ads](https://www.adsbigo.com/privacy.html), [DT Exchange](https://www.digitalturbine.com/legal), [Meta](https://www.facebook.com/privacy/policy/), [Mintegral](https://www.mintegral.com/en/privacy/), [Unity Ads](https://unity.com/legal/privacy-policy), [Vungle](https://liftoff.io/privacy-policy/). Depending on location, your privacy decision, ad format and the specific ad auction, not every provider is addressed on every ad request. Section 4 describes which data is processed on which legal basis; the providers' own purposes, countries and retention rules can be found in their linked privacy notices.
+For the delivery of advertisements, the free app integrates Appodeal. Its mediation and provider networks can include: [Appodeal](https://appodeal.com/privacy-policy/), [AppLovin](https://legal.applovin.com/privacy/), [BidMachine](https://www.bidmachine.com/privacy-policy), **Bidon** (ad mediation), [BIGO Ads](https://www.adsbigo.com/privacy.html), [DT Exchange](https://www.digitalturbine.com/legal), [Meta](https://www.facebook.com/privacy/policy/), [Mintegral](https://www.mintegral.com/en/privacy/), [Unity Ads](https://unity.com/legal/privacy-policy), [Vungle](https://liftoff.io/privacy-policy/). Depending on location, your privacy decision, ad format and the specific ad auction, not every provider is addressed on every ad request. Section 4 describes which data is processed on which legal basis; the providers' own purposes, countries and retention rules can be found in their linked privacy notices.
 
 ### Support by email
 
@@ -82,7 +91,7 @@ The purchase price and payment data are processed by the respective app store; t
 
 ### Error diagnosis (GlitchTip, self-operated)
 
-To fix program errors we use our own GlitchTip installation on Oracle Cloud Infrastructure in Frankfurt am Main (Germany, region eu-frankfurt-1). Error descriptions, stack traces, app/system versions and technical connection data may be processed. Error events are stored for 14 days; rotated web-server access logs are purged after seven days and technical maintenance logs after 30 days.
+To fix program errors we use our own GlitchTip installation on Oracle Cloud Infrastructure in Frankfurt am Main (Germany, region eu-frankfurt-1). Error descriptions, stack traces, app/version and technical connection data may be processed. The current app disables performance tracing, automatic session tracking, default personal data, screenshots and view-hierarchy attachments; it also removes user, request and detailed device context from error events before sending. Error events are stored for 14 days; rotated web-server access logs are purged after seven days and technical maintenance logs after 30 days.
 
 ## 7. Retention and deletion
 
