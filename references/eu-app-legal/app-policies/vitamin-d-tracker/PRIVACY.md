@@ -1,10 +1,19 @@
+---
+layout: legal
+legal_kind: privacy-en
+app_name: "Vitamin D Tracker"
+package_id: "at.persie0.vitamindtracker"
+title: "Privacy Policy – Vitamin D Tracker (English)"
+permalink: /privacy/vitamin-d-tracker/en/
+---
+
 # Privacy Policy – Vitamin D Tracker
 
-**Last updated:** 5 November 2026
+**Last updated:** 24 December 2026
 
 ## 1. Who does this policy apply to?
 
-This policy applies to **Vitamin D Tracker**, an application for keeping vitamin D and sun exposure records with optional weather/UV queries. Health information may constitute specially protected data within the meaning of Art. 9 GDPR; a separate [consent declaration](https://github.com/Persie0/legal/blob/main/references/eu-app-legal/app-policies/GESUNDHEITSEINWILLIGUNG_VITAMIN_D.md) applies to this. A general app EULA click alone cannot replace the required consent. For external websites or voluntarily connected online accounts, the operators' own privacy notices may additionally apply.
+This policy applies to **Vitamin D Tracker**, an application for keeping vitamin D and sun exposure records with optional weather/UV queries. Health information may constitute specially protected data within the meaning of Art. 9 GDPR. The app asks you for separate, explicit health-data consent before unlocking its health-related functions. A general EULA acceptance cannot replace that consent. For external websites or voluntarily connected online accounts, the operators' own privacy notices may additionally apply.
 
 ## 2. Who is the controller?
 
@@ -13,7 +22,7 @@ This policy applies to **Vitamin D Tracker**, an application for keeping vitamin
 ## 3. At a glance
 
 - Your vitamin D, supplement, sun exposure and blood test records are stored locally on your device; no user account is required.
-- For health-related processing that goes beyond keeping the app locally, an express consent under Art. 9 GDPR applies.
+- The app records explicit health-data consent separately from acceptance of its terms; the consent decision, version and timestamp are stored on your device.
 - Optional: UV/weather values via OpenWeather with your own API key, backup/export via Google Drive, Pro unlockings via the app store (verification via RevenueCat).
 - Error reports go to a self-operated GlitchTip installation in Frankfurt am Main.
 
@@ -23,8 +32,8 @@ We distinguish between information processed exclusively in the private storage 
 
 **Local app function**
 
-- Data: vitamin D estimates and history; supplements, sun exposure, skin type and details of the exposed body area; blood test values; reminders, settings and the OpenWeather API key.
-- Legal basis: function you requested; where we process personal data ourselves, Art. 6(1)(b) GDPR. For the evaluation of health-related information insofar as it goes beyond local documentation, Art. 9(2)(a) GDPR through express consent.
+- Data: vitamin D estimates and history; supplements, sun exposure, skin type and details of the exposed body area; blood test values; reminders, settings, the consent record, cached coordinates and the OpenWeather API key.
+- Legal basis: function you requested; where we process personal data ourselves, Art. 6(1)(b) GDPR. For processing of health-related data within our responsibility, Art. 9(2)(a) GDPR through explicit consent.
 - Recipients: none; the processing takes place on your device.
 - Retention/deletion: until you delete it, reset the app data or uninstall.
 
@@ -37,24 +46,24 @@ We distinguish between information processed exclusively in the private storage 
 
 **Providing local UV and weather values** *(optional, at your request)*
 
-- Data: exact latitude/longitude, IP/request metadata, time and your OpenWeather API key.
+- Data: latitude/longitude as supplied by the device (or cached from an earlier lookup), IP/request metadata, time and your OpenWeather API key.
 - Legal basis: Art. 6(1)(b) GDPR and, for health-related use, Art. 9(2)(a) GDPR through express consent. The location permission alone is not consent to other purposes.
-- Recipients: OpenWeather according to its account/API terms (see section 6).
+- Recipients: the operating system's geocoding service for the location name; OpenWeather for UV/weather requests when an API key is configured (see section 6).
 - Retention: Persie0 does not store the request on a server; local results/histories remain until you delete them. OpenWeather stores request/account logs according to its policy.
 
 **Choosing regional defaults, currency, language or the consent flow**
 
-- Data: public IP address, request metadata and a country/region derived from them; no GPS location.
+- Data: public IP address, request metadata and a country/region derived from them; no GPS location for this country lookup. The app can also use its device locale and time zone if network lookup fails.
 - Legal basis: Art. 6(1)(f) GDPR (minimal regional configuration). Regional settings can be overridden where offered.
 - Recipients: whichever country-lookup service is available first (see section 6).
 - Retention: the response is used transiently or cached locally; Persie0 keeps no server log. Providers store request logs according to their policies.
 
 **Backing up, restoring and exporting your data on request** *(optional)*
 
-- Data: Google account authorisation and access to Drive app data; database backup, settings and generated table/export summaries with possible vitamin D, supplement, sun exposure and blood test data.
-- Legal basis: Art. 6(1)(a)/(b) GDPR and, for health-related data, Art. 9(2)(a) GDPR through express consent. Synchronisation is optional; withdrawal by disconnecting.
+- Data: Google account authorisation, the selected account's email address, access to Drive app data, database backup, settings and generated table/export summaries with possible vitamin D, supplement, sun exposure and blood test data.
+- Legal basis: Art. 6(1)(a)/(b) GDPR and, for health-related data, Art. 9(2)(a) GDPR through express consent. Synchronisation is optional; once connected, the app may synchronise changes automatically. You can stop future synchronisation by signing out of Google Drive.
 - Recipients: Google; the data is stored in the Google Drive account you select (see section 6).
-- Retention: until you delete the backup/export in Drive, disconnect/delete the app data or close the Google account; limited Google backup/deletion cycles may persist.
+- Retention: until you delete the backup/export in Drive or close the Google account; limited Google backup/deletion cycles may persist. Disconnecting or uninstalling the app alone does not delete existing copies in Drive.
 
 **Error analysis**
 
@@ -81,19 +90,19 @@ To verify purchased Pro unlockings we use RevenueCat; purchase and payment data 
 
 ### UV/weather retrieval (OpenWeather)
 
-For the UV/weather values you request, coordinates and your API key are transmitted to OpenWeather. [Provider privacy notice](https://openweather.co.uk/privacy-policy)
+When you use the location/UV-weather function, the app may obtain your location name using the platform geocoding service. With a configured API key, the app sends coordinates and your API key to OpenWeather over HTTPS. Cached coordinates may be reused for subsequent refreshes. [Provider privacy notice](https://openweather.co.uk/privacy-policy)
 
 ### Country lookup
 
-For regional defaults, the first available of the services ipapi.co, FreeIPAPI or ip-api.com is queried. [Provider privacy notice](https://ipapi.co/privacy/)
+For regional defaults, the app first attempts an HTTPS IP-country lookup using ipapi.co or FreeIPAPI, falling back to the device locale or time zone if needed. [ipapi.co privacy notice](https://ipapi.co/privacy/) · [FreeIPAPI privacy notice](https://freeipapi.com/privacy)
 
 ### Optional Google Drive backup and export
 
-Backup and export go to the Google account you select. [Provider privacy notice](https://developers.google.com/terms/api-services-user-data-policy)
+Backup and export go to the Google account you select. Once configured, automatic synchronisation may resume on later app launches. [Google privacy policy](https://policies.google.com/privacy) · [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy).
 
 ### Error diagnosis (GlitchTip, self-operated)
 
-To fix errors we use our own GlitchTip installation on Oracle Cloud Infrastructure in Frankfurt am Main (Germany, region eu-frankfurt-1). Technical error reports may contain stack traces, app/system versions and connection data. Error events are stored for 14 days; rotated web-server access logs are purged after seven days and maintenance logs after 30 days.
+To fix errors we use our own GlitchTip installation on Oracle Cloud Infrastructure in Frankfurt am Main (Germany, region eu-frankfurt-1). Technical error reports may contain stack traces, app/system versions and connection data. The current app initializes the error-reporting SDK after consent and removes the event's user, request, tags and detailed device context before sending. Error events are stored for 14 days; rotated web-server access logs are purged after seven days and maintenance logs after 30 days.
 
 ## 7. Retention and deletion
 
