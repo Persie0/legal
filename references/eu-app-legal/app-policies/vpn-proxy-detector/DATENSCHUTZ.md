@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: VPN & Proxy Detector
+package_id: at.persie0.vpn_proxy_detector
+title: Datenschutzerklärung – VPN & Proxy Detector
+permalink: /privacy/vpn-proxy-detector/
+---
+
 # Datenschutzerklärung für VPN & Proxy Detector
 
 **Stand:** 5. November 2026

@@ -1,3 +1,11 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: Video Upscaler Offline (macOS)
+title: Datenschutzerklärung – Video Upscaler Offline (macOS)
+permalink: /privacy/video-upscaler-offline-macos/
+---
+
 # Datenschutzerklärung für Video Upscaler Offline (macOS)
 
 **Stand:** 5. November 2026

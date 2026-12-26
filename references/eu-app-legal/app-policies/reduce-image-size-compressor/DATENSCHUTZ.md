@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: Reduce Image Size - Compressor
+package_id: at.persie0.image_compress
+title: Datenschutzerklärung – Reduce Image Size - Compressor
+permalink: /privacy/reduce-image-size-compressor/
+---
+
 # Datenschutzerklärung für Reduce Image Size – Compressor
 
 **Stand:** 5. November 2026

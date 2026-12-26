@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: Recipe Price Calculator
+package_id: at.austriao.food_portion_price_calulator
+title: Datenschutzerklärung – Recipe Price Calculator
+permalink: /privacy/recipe-price-calculator/
+---
+
 # Datenschutzerklärung für Recipe Price Calculator
 
 **Stand:** 5. November 2026

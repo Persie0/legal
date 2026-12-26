@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: Vitamin D Tracker
+package_id: at.persie0.vitamindtracker
+title: Datenschutzerklärung – Vitamin D Tracker
+permalink: /privacy/vitamin-d-tracker/
+---
+
 # Datenschutzerklärung – Vitamin D Tracker
 
 **Stand:** 5. November 2026

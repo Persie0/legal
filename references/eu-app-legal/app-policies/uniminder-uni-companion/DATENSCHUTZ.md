@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: UniMinder - Uni Companion
+package_id: at.persie0.uniminder
+title: Datenschutzerklärung – UniMinder - Uni Companion
+permalink: /privacy/uniminder-uni-companion/
+---
+
 # Datenschutzerklärung für UniMinder – Uni Companion
 
 **Stand:** 5. November 2026

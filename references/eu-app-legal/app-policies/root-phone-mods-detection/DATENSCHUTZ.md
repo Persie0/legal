@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: Root & Phone Mods Detection
+package_id: at.persie0.root_detection_app
+title: Datenschutzerklärung – Root & Phone Mods Detection
+permalink: /privacy/root-phone-mods-detection/
+---
+
 # Datenschutzerklärung für Root & Phone Mods Detection
 
 **Stand:** 5. November 2026

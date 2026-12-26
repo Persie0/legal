@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: Selfie Diary
+package_id: com.persie0.selfie_diary
+title: Datenschutzerklärung – Selfie Diary
+permalink: /privacy/selfie-diary/
+---
+
 # Datenschutzerklärung für Selfie Diary
 
 **Stand:** 5. November 2026

@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: QR Code Tools (Offline)
+package_id: at.austrianapps.qr_code_scanner
+title: Datenschutzerklärung – QR Code Tools (Offline)
+permalink: /privacy/qr-code-tools-offline/
+---
+
 # Datenschutzerklärung für QR Code Tools (Offline)
 
 **Stand:** 5. November 2026

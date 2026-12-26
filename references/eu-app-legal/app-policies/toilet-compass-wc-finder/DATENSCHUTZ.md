@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: 'Toilet Compass: WC Finder'
+package_id: at.persie0.toiletcompass
+title: 'Datenschutzerklärung – Toilet Compass: WC Finder'
+permalink: /privacy/toilet-compass-wc-finder/
+---
+
 # Datenschutzerklärung für Toilet Compass: WC Finder
 
 **Stand:** 5. November 2026

@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: Screenshot Detector
+package_id: at.persie0.screenchecker
+title: Datenschutzerklärung – Screenshot Detector
+permalink: /privacy/screenshot-detector/
+---
+
 # Datenschutzerklärung für Screenshot Detector
 
 **Stand:** 5. November 2026

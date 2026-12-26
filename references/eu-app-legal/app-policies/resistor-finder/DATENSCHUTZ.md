@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: Resistor Finder
+package_id: at.austriao.resistor_calc
+title: Datenschutzerklärung – Resistor Finder
+permalink: /privacy/resistor-finder/
+---
+
 # Datenschutzerklärung – Resistor Finder
 
 **Stand:** 5. November 2026

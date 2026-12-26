@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: 'PureMic: Remove Recorder Noise'
+package_id: at.persie0.recordernoiseremover
+title: 'Datenschutzerklärung – PureMic: Remove Recorder Noise'
+permalink: /privacy/puremic-remove-recorder-noise/
+---
+
 # Datenschutzerklärung für PureMic: Remove Recorder Noise
 
 **Stand:** 5. November 2026

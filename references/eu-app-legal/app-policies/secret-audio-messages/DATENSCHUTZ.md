@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: Secret Audio Messages
+package_id: at.austriao.secret_audio_message
+title: Datenschutzerklärung – Secret Audio Messages
+permalink: /privacy/secret-audio-messages/
+---
+
 # Datenschutzerklärung für Secret Audio Messages
 
 **Stand:** 5. November 2026

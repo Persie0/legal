@@ -1,3 +1,12 @@
+---
+layout: legal
+legal_kind: privacy
+app_name: 'Yoyillo: Learn Chinese Offline'
+package_id: at.persie0.hanziHero
+title: 'Datenschutzerklärung – Yoyillo: Learn Chinese Offline'
+permalink: /privacy/yoyillo-learn-chinese-offline/
+---
+
 # Datenschutzerklärung für Yoyillo: Learn Chinese Offline
 
 **Stand:** 5. November 2026
