@@ -53,3 +53,10 @@ Basiskette für die genannten Apps: Appodeal, AppLovin, BidMachine, Bidon, BIGO 
 - Die Datenschutz- und Aufbewahrungshinweise von Sentry sind unter https://sentry.io/privacy/ abrufbar. Spezifische Aufbewahrungswerte können von Tarif/Organisation abhängen; daher keine 14-Tage-Zusage.
 
 **Endnutzertexte:** [alle 32 Apps](app-policies/README.md). **Quellcodebasierte App-Checklisten:** [App-Checklisten](app-checklists/README.md).
+
+
+## File Repair — 30 December 2026
+
+- Source review: File Repair app, package `at.persie0.filerepair`, Android and iOS, main `e041a5bafb8212f48a9ca4b64a5d8f50500ffcf4`. Local selected/reference/sidecar file inspection, repair, validation, temporary copies and user-specified output; independent storage provider may sync. No separate app account, advertising SDK or ad-identifier integration identified in inspected source. RevenueCat configured at startup with anonymous SDK identity; one-file credit purchase disabled pending redemption. Release Sentry-compatible diagnostics to self-hosted GlitchTip, traces/session, screenshot/view capture, default PII, log/metric callbacks and selected event context disabled. Do not claim that all diagnostic errors/breadcrumbs are free of incidental filenames or paths. No live telemetry, deployed settings, store declarations, or purchase/restore sandbox observed.
+- Before release: verify project-specific GlitchTip retention/backup policy and diagnostic scrubbing of filenames/paths; RevenueCat retention, transfer safeguards and actual configuration; store data safety/privacy/consumer disclosures and product availability; support/withdrawal details; update the app's currently generic privacy and store-terms links only after new app pages are deployed and verified. No changes were made to the app repo or store dashboards.
+- Reference: [GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/), [RevenueCat customer IDs](https://www.revenuecat.com/docs/customers/user-ids), [RevenueCat privacy disclosures](https://www.revenuecat.com/docs/platform-resources/apple-platform-resources/apple-app-privacy).

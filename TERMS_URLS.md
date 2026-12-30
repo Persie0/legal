@@ -13,6 +13,7 @@ These are the intended GitHub Pages URLs for the existing German Terms of Servic
 | DoubleTapKing | `at.austriao.double_tap_king` | https://persie0.github.io/legal/terms/doubletapking/ |
 | EarnMeter | `at.persie0.paymeter` | https://persie0.github.io/legal/terms/earnmeter/ |
 | Fake Location Detector | `at.austriao.fake_gps_detector_app` | https://persie0.github.io/legal/terms/fake-location-detector/ |
+| File Repair | `at.persie0.filerepair` | https://persie0.github.io/legal/terms/file-repair/ |
 | Finger Chooser | `at.persie0.finger_chooser` | https://persie0.github.io/legal/terms/finger-chooser/ |
 | Image Upscaler Offline | `at.persie0.image_enhancer` | https://persie0.github.io/legal/terms/image-upscaler-offline/ |
 | Live Noise Cancellation Demo | `at.austriao.live_noise_cancelling` | https://persie0.github.io/legal/terms/live-noise-cancellation-demo/ |
