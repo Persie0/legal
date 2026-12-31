@@ -10,6 +10,7 @@ These are the intended GitHub Pages URLs for the existing German Terms of Servic
 | Arbitrage Betting Calculator | `at.persie0.surebets_calculator` | https://persie0.github.io/legal/terms/arbitrage-betting-calculator/ |
 | Background Noise Remover | `at.persie0.noise_remover` | https://persie0.github.io/legal/terms/background-noise-remover/ |
 | Boost Phone Audio Volume | `com.persie0.audiobooster` | https://persie0.github.io/legal/terms/boost-phone-audio-volume/ |
+| Crop Rally: Farming Arcade (Harvestlaufer) | `at.persie0.croprally` | https://persie0.github.io/legal/terms/crop-rally/ |
 | DoubleTapKing | `at.austriao.double_tap_king` | https://persie0.github.io/legal/terms/doubletapking/ |
 | EarnMeter | `at.persie0.paymeter` | https://persie0.github.io/legal/terms/earnmeter/ |
 | Fake Location Detector | `at.austriao.fake_gps_detector_app` | https://persie0.github.io/legal/terms/fake-location-detector/ |
@@ -28,6 +29,7 @@ These are the intended GitHub Pages URLs for the existing German Terms of Servic
 | QR Code Tools | `at.austrianapps.qr_code_scanner` | https://persie0.github.io/legal/terms/qr-code-tools-offline/ |
 | Recipe Price Calculator | `at.austriao.food_portion_price_calulator` | https://persie0.github.io/legal/terms/recipe-price-calculator/ |
 | Reduce Image Size | `at.persie0.image_compress` | https://persie0.github.io/legal/terms/reduce-image-size-compressor/ |
+| RepLab (ScienceWorkout) | `at.persie0.replab` | https://persie0.github.io/legal/terms/replab/ |
 | Resistor Color Code Scanner | `at.austriao.resistor_scanner` | https://persie0.github.io/legal/terms/resistor-color-code-scanner/ |
 | Resistor Finder | `at.austriao.resistor_calc` | https://persie0.github.io/legal/terms/resistor-finder/ |
 | Root & Phone Mods Detection | `at.persie0.root_detection_app` | https://persie0.github.io/legal/terms/root-phone-mods-detection/ |
